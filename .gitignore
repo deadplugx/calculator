@@ -1,0 +1,6 @@
+.vscode/extensions.json
+build/
+.dart_tool/
+.idea/
+.metadata
+main
